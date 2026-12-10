@@ -1,0 +1,21 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# Node / frontend
+node_modules/
+frontend/dist/
+
+# Build output (the frontend build is copied here; rebuild with `npm run build`)
+backend/static/
+
+# Local config and secrets
+.env
+.env.*
+.databricks/
+
+# OS / IDE
+.DS_Store
+.idea/
+.vscode/

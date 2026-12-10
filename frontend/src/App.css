@@ -1,0 +1,41 @@
+.page { max-width: 1200px; margin: 0 auto; padding: 24px 16px; text-align: left; font-family: system-ui, sans-serif; }
+.muted { color: #666; }
+.error { background: #fde8e8; color: #9b1c1c; padding: 12px; border-radius: 6px; white-space: pre-wrap; }
+.table-wrap { overflow-x: auto; }
+table { border-collapse: collapse; width: 100%; font-size: 14px; }
+th, td { border-bottom: 1px solid #e5e5e5; padding: 8px 10px; text-align: left; vertical-align: top; }
+th { background: #f6f6f6; font-weight: 600; }
+tr.clickable { cursor: pointer; }
+tr.clickable:hover { background: #f3f7ff; }
+tr.selected { background: #e6efff; }
+tr.warn { background: #fff6e0; }
+.detail { margin-top: 32px; padding-top: 8px; border-top: 2px solid #e5e5e5; }
+.tabs { display: flex; gap: 8px; margin: 12px 0 16px; flex-wrap: wrap; }
+.tabs button { padding: 8px 14px; border: 1px solid #ccc; background: #fff; border-radius: 6px; cursor: pointer; font-size: 14px; }
+.tabs button.active { background: #1a1a1a; color: #fff; border-color: #1a1a1a; }
+code { font-size: 13px; }
+
+/* Layout additions for the Agents section */
+.app-header { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: flex-end; gap: 12px; }
+.row-between { display: flex; flex-wrap: wrap; justify-content: space-between; align-items: center; gap: 12px; }
+.nowrap { white-space: nowrap; }
+.mono { font-family: ui-monospace, Menlo, Consolas, monospace; font-size: 13px; }
+button.primary { background: #1a1a1a; color: #fff; border: 1px solid #1a1a1a; padding: 8px 14px; border-radius: 6px; cursor: pointer; }
+button.primary:disabled { opacity: 0.6; cursor: default; }
+button.link { background: none; border: none; color: #1f5fbf; cursor: pointer; padding: 2px 6px; font-size: 14px; }
+.actions { display: flex; gap: 8px; margin: 12px 0; flex-wrap: wrap; }
+.actions button:not(.primary) { padding: 8px 14px; border: 1px solid #ccc; background: #fff; border-radius: 6px; cursor: pointer; }
+.badge { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; font-size: 12px; background: #eee; color: #555; }
+.badge.ok { background: #e2f3ea; color: #1d7a4f; }
+.badge.warn { background: #fbf0d9; color: #8a5a00; }
+.notice { background: #e8f1fd; color: #1f4f8f; padding: 10px 12px; border-radius: 6px; }
+.warn-box { background: #fff6e0; padding: 10px 14px; border-radius: 6px; margin: 8px 0; }
+.warn-box ul { margin: 6px 0 0; padding-left: 18px; }
+.config pre { background: #f6f6f6; padding: 10px; border-radius: 6px; white-space: pre-wrap; }
+.config h4 { margin: 14px 0 6px; }
+.agent-form { display: grid; gap: 6px; max-width: 760px; }
+.agent-form label { font-weight: 600; margin-top: 10px; }
+.agent-form input, .agent-form textarea { padding: 8px; border: 1px solid #ccc; border-radius: 6px; font: inherit; width: 100%; box-sizing: border-box; }
+.agent-form fieldset { border: 1px solid #e5e5e5; border-radius: 6px; padding: 10px 12px; margin-top: 10px; display: grid; gap: 10px; }
+.agent-form .example { display: grid; gap: 6px; padding-bottom: 10px; border-bottom: 1px dashed #e5e5e5; }
+.agent-form fieldset > button { justify-self: start; padding: 6px 12px; border: 1px solid #ccc; background: #fff; border-radius: 6px; cursor: pointer; }

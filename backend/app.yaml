@@ -1,0 +1,7 @@
+# Databricks Apps config — how the platform starts the app (like a Procfile)
+command: ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
+
+env:
+  # Filled in by the platform from the app resource named "sql-warehouse"
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
