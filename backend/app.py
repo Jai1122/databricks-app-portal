@@ -16,6 +16,11 @@ from db import run_many, run_query
 app = FastAPI(title="Data Observability Portal")
 app.include_router(agents_router)        # /api/agents/... (Agents part of the portal)
 
+# Spike-only feasibility routes (branch spike/genie-framework); off unless explicitly enabled
+if os.getenv("SPIKE_ROUTES_ENABLED", "false").lower() == "true":
+    from spike_routes import router as spike_router
+    app.include_router(spike_router)
+
 
 # ----------------------------------------------------------------------
 # Error handling (≈ @ControllerAdvice)

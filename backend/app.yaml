@@ -5,3 +5,13 @@ env:
   # Filled in by the platform from the app resource named "sql-warehouse"
   - name: DATABRICKS_WAREHOUSE_ID
     valueFrom: sql-warehouse
+
+  # --- Spike only (branch spike/genie-framework) ---
+  - name: SPIKE_ROUTES_ENABLED
+    value: "true"
+  - name: SPIKE_TABLE
+    value: samples.nyctaxi.trips
+  - name: SPIKE_PLATFORM_GROUP
+    value: spike-gf-platform
+  - name: SPIKE_LAKEBASE_ENDPOINT
+    value: projects/genie-gf-spike/branches/production/endpoints/primary
