@@ -1,4 +1,7 @@
 fastapi
 uvicorn
-databricks-sdk
+databricks-sdk>=0.178.0
 databricks-sql-connector
+psycopg[binary,pool]
+httpx
+PyJWT[crypto]
