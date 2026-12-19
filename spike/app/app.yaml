@@ -1,0 +1,23 @@
+# Databricks Apps config for the standalone spike app
+command: ["uvicorn", "app:app", "--host", "0.0.0.0", "--port", "8000"]
+
+env:
+  # From the app resource named "sql-warehouse" (add it in the app settings)
+  - name: DATABRICKS_WAREHOUSE_ID
+    valueFrom: sql-warehouse
+  # Fill these in before deploying (non-secret)
+  - name: SPIKE_TABLE
+    value: "<catalog>.<schema>.<table used for the minimal agent>"
+  - name: SPIKE_PLATFORM_GROUP
+    value: "<test group name>"
+  - name: SPIKE_LAKEBASE_ENDPOINT
+    value: "projects/<project>/branches/<branch>/endpoints/<endpoint>"
+  # S10 only (GitHub App), each from a secret resource you add in the app settings:
+  # - name: SPIKE_GH_APP_ID
+  #   valueFrom: gh-app-id
+  # - name: SPIKE_GH_INSTALLATION_ID
+  #   valueFrom: gh-installation-id
+  # - name: SPIKE_GH_PRIVATE_KEY
+  #   valueFrom: gh-private-key
+  # - name: SPIKE_GH_REPO
+  #   value: "<owner>/<throwaway repo>"

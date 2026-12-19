@@ -1,0 +1,10 @@
+# Copy to spike-config.ps1, fill in, then:  . .\spike-config.ps1      (no secrets in this file)
+$env:DATABRICKS_CONFIG_PROFILE = "<cli profile for the CLIENT DEV workspace>"
+$env:SPIKE_WAREHOUSE_ID = "<pro or serverless SQL warehouse id>"
+$env:SPIKE_TABLES = "samples.nyctaxi.trips,samples.tpch.orders,samples.tpch.customer"
+$env:SPIKE_TEST_GROUP = "<test group for CAN_RUN grants>"
+$env:SPIKE_PLATFORM_GROUP = "<test group for CAN_MANAGE grants>"
+$env:SPIKE_LAKEBASE_ENDPOINT = "projects/<project>/branches/<branch>/endpoints/<endpoint>"
+# $env:SPIKE_SECOND_USER = "<second test user email>"
+# $env:SPIKE_NO_ACCESS_TABLE = "<catalog.schema.table>"
+# $env:SPIKE_SYNTH_SCHEMA = "<catalog>.<sandbox schema>"

@@ -1,0 +1,6 @@
+fastapi
+uvicorn
+databricks-sdk>=0.178.0
+psycopg[binary,pool]
+httpx
+PyJWT[crypto]

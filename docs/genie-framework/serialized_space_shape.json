@@ -1,0 +1,126 @@
+{
+ "version": "int",
+ "config": {
+  "sample_questions": [
+   {
+    "id": "str",
+    "question": [
+     "str"
+    ]
+   }
+  ]
+ },
+ "data_sources": {
+  "tables": [
+   {
+    "identifier": "str",
+    "description": [
+     "str"
+    ],
+    "column_configs": [
+     {
+      "column_name": "str",
+      "description": [
+       "str"
+      ],
+      "synonyms": [
+       "str"
+      ]
+     }
+    ]
+   }
+  ]
+ },
+ "instructions": {
+  "text_instructions": [
+   {
+    "id": "str",
+    "content": [
+     "str"
+    ]
+   }
+  ],
+  "example_question_sqls": [
+   {
+    "id": "str",
+    "question": [
+     "str"
+    ],
+    "sql": [
+     "str"
+    ]
+   }
+  ],
+  "join_specs": [
+   {
+    "id": "str",
+    "left": {
+     "identifier": "str",
+     "alias": "str"
+    },
+    "right": {
+     "identifier": "str",
+     "alias": "str"
+    },
+    "sql": [
+     "str"
+    ]
+   }
+  ],
+  "sql_snippets": {
+   "filters": [
+    {
+     "id": "str",
+     "sql": [
+      "str"
+     ],
+     "display_name": "str",
+     "synonyms": [
+      "str"
+     ]
+    }
+   ],
+   "expressions": [
+    {
+     "id": "str",
+     "alias": "str",
+     "sql": [
+      "str"
+     ],
+     "display_name": "str"
+    }
+   ],
+   "measures": [
+    {
+     "id": "str",
+     "alias": "str",
+     "sql": [
+      "str"
+     ],
+     "display_name": "str"
+    }
+   ]
+  }
+ },
+ "benchmarks": {
+  "questions": [
+   {
+    "id": "str",
+    "question": [
+     "str"
+    ],
+    "answer": [
+     {
+      "format": "str",
+      "content": [
+       "str"
+      ]
+     }
+    ],
+    "evaluation_note": [
+     "str"
+    ]
+   }
+  ]
+ }
+}

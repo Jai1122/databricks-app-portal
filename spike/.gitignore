@@ -1,0 +1,6 @@
+state/
+.venv/
+__pycache__/
+spike-config.sh
+spike-config.ps1
+*.pem
